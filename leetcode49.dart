@@ -20,7 +20,6 @@ void main() {
 
   for (final c in cases) {
     final result = groupAnagrams(c.input);
-    // Sort inner lists and outer list for deterministic comparison
     final sorted = result.map((g) => g..sort()).toList()
       ..sort((a, b) => a.first.compareTo(b.first));
     print('${c.label}: ${c.input}');
